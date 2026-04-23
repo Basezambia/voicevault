@@ -26,8 +26,7 @@ interface Story {
   category: string
   description: string
   narrationText: string
-  isPlaying: boolean
-  isLoading: boolean
+  voiceId: string
 }
 
 const stories: Story[] = [
@@ -36,104 +35,90 @@ const stories: Story[] = [
     title: 'How I Met Your Grandfather',
     narrator: 'Eleanor Mitchell',
     relation: 'Grandmother',
-    duration: '12:34',
+    duration: '0:45',
     category: 'Love Stories',
     description:
-      'The story of a chance encounter at a New York train station in 1962 that led to 58 years of marriage.',
+      'A chance encounter at a New York train station in 1962 that led to 58 years of marriage.',
     narrationText:
-      'It was a crisp autumn morning in October 1962. I was standing on the platform at Grand Central Station, waiting for the train to take me back to Boston. I had just finished my first week at my new job in the city, and I was feeling both exhausted and exhilarated. Then, quite suddenly, a tall man with kind eyes bumped right into me, scattering my papers everywhere. "Oh, I am so terribly sorry," he said, kneeling down to help gather them up. That was your grandfather. And from that moment on, I just knew.',
-    isPlaying: false,
-    isLoading: false,
+      'It was a crisp autumn morning in October 1962. I was standing on the platform at Grand Central Station, waiting for the train to Boston. Then a tall man with kind eyes bumped right into me, scattering my papers everywhere. "I am so terribly sorry," he said, kneeling to help. That was your grandfather. And from that moment on, I just knew.',
+    voiceId: 'EXAVITQu4vr4xnSDxMaL',
   },
   {
     id: 2,
     title: 'The Secret Family Recipe',
     narrator: 'Robert Chen',
     relation: 'Grandfather',
-    duration: '8:47',
+    duration: '0:40',
     category: 'Traditions',
     description:
-      "Great-grandmother's dumpling recipe passed down through four generations, told in Mandarin and English.",
+      "Great-grandmother's dumpling recipe passed down through four generations.",
     narrationText:
-      'Every Sunday morning, my grandmother would wake up before dawn to make dumplings. She never wrote down the recipe. She said the secret was in the feel of the dough between your fingers. "Too much water and they fall apart," she would tell me. "Too little, and they are tough as stones." I watched her hands for years before I could make them myself. Now I pass this same secret to you, my grandchildren.',
-    isPlaying: false,
-    isLoading: false,
+      'Every Sunday morning, my grandmother would wake before dawn to make dumplings. She never wrote the recipe down. She said the secret was in the feel of the dough between your fingers. Too much water and they fall apart. Too little, and they are tough as stones. I watched her hands for years before I could make them myself.',
+    voiceId: 'pNInz6obpgDQGcFmaJgB',
   },
   {
     id: 3,
     title: 'Christmas During the War',
     narrator: "James O'Brien",
     relation: 'Great-Grandfather',
-    duration: '15:21',
+    duration: '0:50',
     category: 'History',
     description:
-      'A vivid retelling of celebrating Christmas in London during WWII — the blackout, the shelter, and unexpected joy.',
+      'Celebrating Christmas in London during WWII — the blackout, the shelter, and unexpected joy.',
     narrationText:
-      'Christmas 1943. London was dark. The blackout meant no lights on the streets, no decorations in shop windows. We were huddled in the underground shelter when my mother produced, as if by magic, a small pine branch she had found near the park. She hung three small candles on it and lit them. In that dim, damp shelter, surrounded by strangers who had become friends, we sang Silent Night. And for just a moment, the war felt very far away.',
-    isPlaying: false,
-    isLoading: false,
+      'Christmas 1943. London was dark. The blackout meant no lights on the streets. We were huddled in the underground shelter when my mother produced a small pine branch. She hung three candles on it and lit them. In that dim shelter, we sang Silent Night. And for just a moment, the war felt very far away.',
+    voiceId: 'JBFqnCBsd6RMkjVDRZzb',
   },
   {
     id: 4,
     title: 'My First Day in America',
     narrator: 'Maria Santos',
     relation: 'Grandmother',
-    duration: '10:08',
+    duration: '0:45',
     category: 'Journeys',
     description:
       'Arriving at Ellis Island from the Philippines in 1978 with just $50 and a suitcase full of dreams.',
     narrationText:
-      'When the ferry approached Ellis Island, I could see the Statue of Liberty in the distance. My heart was pounding so hard I thought everyone on that boat could hear it. I clutched my suitcase with both hands. Inside were all my belongings: two dresses, a photograph of my family, my grandmother rosary, and exactly fifty American dollars. I was twenty-two years old, I spoke very little English, and I was absolutely terrified. But I was also filled with something I can only describe as hope.',
-    isPlaying: false,
-    isLoading: false,
+      "When the ferry approached, I could see the Statue of Liberty in the distance. My heart was pounding. I clutched my suitcase. Inside were all my belongings: two dresses, a photograph, my grandmother's rosary, and exactly fifty American dollars. I was twenty-two, spoke little English, and was absolutely terrified. But I was also filled with hope.",
+    voiceId: 'cgSgspJ2msm6clMCkdW9',
   },
   {
     id: 5,
     title: 'The Lullaby I Sang for You',
     narrator: 'Helen Park',
     relation: 'Grandmother',
-    duration: '5:22',
+    duration: '0:38',
     category: 'Lullabies',
     description:
-      'The traditional Korean lullaby that Helen sang to all her children and grandchildren, now preserved forever.',
+      'The traditional Korean lullaby that Helen sang to all her children and grandchildren.',
     narrationText:
-      'This is the lullaby my own mother sang to me when I was a little girl in Seoul. I sang it to your mother when she was born, and to you when you were small. It translates roughly as: "Sleep, sleep, my little one. The moon is watching over you. The stars are singing softly. Tomorrow brings new adventures, but tonight, you are safe in my arms." Even now, when I hum these notes, I feel her presence beside me.',
-    isPlaying: false,
-    isLoading: false,
+      "This is the lullaby my own mother sang to me when I was a little girl in Seoul. I sang it to your mother when she was born, and to you when you were small. It translates roughly as: Sleep, sleep, my little one. The moon is watching over you. Tomorrow brings new adventures, but tonight, you are safe in my arms.",
+    voiceId: 'XrExE9yKIg1WjnnlVkGX',
   },
   {
     id: 6,
     title: 'Building Our Family Home',
     narrator: 'William Mitchell',
     relation: 'Grandfather',
-    duration: '11:55',
+    duration: '0:42',
     category: 'Memories',
     description:
-      'The summer of 1975 when William built the family lake house with his own hands — board by board.',
+      'The summer of 1975 when William built the family lake house with his own hands.',
     narrationText:
-      'Your grandmother and I bought this land for three thousand dollars. People thought we were crazy. "What do you need a lake house for?" they asked. But I had a vision. Every Saturday morning that summer, I drove out here with my tools and a thermos of coffee. I laid every floorboard myself. I hammered every nail. The porch overlooks the water because your grandmother loves watching the sunset. Every scratch on those floorboards tells a story of love and persistence.',
-    isPlaying: false,
-    isLoading: false,
+      "Your grandmother and I bought this land for three thousand dollars. Every Saturday that summer, I drove out with my tools and a thermos of coffee. I laid every floorboard myself. The porch overlooks the water because your grandmother loves watching the sunset. Every scratch on those boards tells a story of love and persistence.",
+    voiceId: 'IKne3meq5aSn9XLyUdCD',
   },
 ]
 
-const categories = [
-  'All Stories',
-  'Love Stories',
-  'Traditions',
-  'History',
-  'Journeys',
-  'Lullabies',
-  'Memories',
-]
+const categories = ['All Stories', 'Love Stories', 'Traditions', 'History', 'Journeys', 'Lullabies', 'Memories']
 
 function SoundWaveMini() {
   return (
-    <div className="flex items-center gap-[2px] h-6">
-      {[8, 16, 12, 20, 10, 18, 14, 22, 8, 16, 20, 12].map((h, i) => (
+    <div className="flex items-center gap-[2px] h-5">
+      {[8, 14, 10, 18, 8, 16, 12, 18, 8, 14, 16, 10].map((h, i) => (
         <motion.div
           key={i}
-          className="w-[2px] rounded-full bg-amber-400"
+          className="w-[2px] rounded-full bg-primary/50"
           animate={{ height: `${h}px` }}
           transition={{
             duration: 0.6,
@@ -147,110 +132,77 @@ function SoundWaveMini() {
   )
 }
 
-// Default voices for each narrator to make it sound authentic
-const NARRATOR_VOICES: Record<string, string> = {
-  'Eleanor Mitchell': 'Rachel',
-  'Robert Chen': 'Adam',
-  "James O'Brien": 'Charlie',
-  'Maria Santos': 'Charlotte',
-  'Helen Park': 'Matilda',
-  'William Mitchell': 'Antoni',
-}
-
 export function StoryArchiveSection() {
   const [activeCategory, setActiveCategory] = useState('All Stories')
-  const [storyList, setStoryList] = useState(stories)
   const [playingId, setPlayingId] = useState<number | null>(null)
   const [loadingId, setLoadingId] = useState<number | null>(null)
   const audioRef = useRef<HTMLAudioElement | null>(null)
 
-  const generateAndPlay = useCallback(
-    async (story: Story) => {
-      // Stop any current playback
+  const generateAndPlay = useCallback(async (story: Story) => {
+    // If same story is playing, stop it
+    if (playingId === story.id) {
       if (audioRef.current) {
         audioRef.current.pause()
         audioRef.current = null
       }
+      setPlayingId(null)
+      return
+    }
 
-      // If same story is playing, just stop
-      if (playingId === story.id) {
-        setPlayingId(null)
-        setStoryList((prev) =>
-          prev.map((s) => ({ ...s, isPlaying: false }))
-        )
-        return
+    // Stop any current playback first
+    if (audioRef.current) {
+      audioRef.current.pause()
+      audioRef.current = null
+      setPlayingId(null)
+    }
+
+    setLoadingId(story.id)
+
+    try {
+      const res = await fetch('/api/tts', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          text: story.narrationText,
+          voiceId: story.voiceId,
+          modelId: 'eleven_multilingual_v2',
+          stability: 0.6,
+          similarityBoost: 0.7,
+        }),
+      })
+
+      if (!res.ok) {
+        const err = await res.json()
+        throw new Error(err.error || 'Failed to generate speech')
       }
 
-      setLoadingId(story.id)
-      setStoryList((prev) =>
-        prev.map((s) => ({ ...s, isLoading: s.id === story.id }))
-      )
+      const audioBlob = await res.blob()
+      const audioUrl = URL.createObjectURL(audioBlob)
+      const audio = new Audio(audioUrl)
 
-      try {
-        const res = await fetch('/api/tts', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            text: story.narrationText,
-            voiceId: NARRATOR_VOICES[story.narrator] || 'Rachel',
-            modelId: 'eleven_multilingual_v2',
-            stability: 0.6,
-            similarityBoost: 0.7,
-          }),
-        })
-
-        if (!res.ok) {
-          const err = await res.json()
-          throw new Error(err.error || 'Failed to generate speech')
-        }
-
-        const audioBlob = await res.blob()
-        const audioUrl = URL.createObjectURL(audioBlob)
-        const audio = new Audio(audioUrl)
-
-        audio.onplay = () => {
-          setPlayingId(story.id)
-          setStoryList((prev) =>
-            prev.map((s) =>
-              s.id === story.id
-                ? { ...s, isPlaying: true, isLoading: false }
-                : { ...s, isPlaying: false }
-            )
-          )
-        }
-
-        audio.onended = () => {
-          setPlayingId(null)
-          setStoryList((prev) =>
-            prev.map((s) => ({ ...s, isPlaying: false }))
-          )
-          URL.revokeObjectURL(audioUrl)
-        }
-
-        audio.onerror = () => {
-          toast.error('Playback error. Please try again.')
-          setPlayingId(null)
-          setLoadingId(null)
-          setStoryList((prev) =>
-            prev.map((s) => ({ ...s, isPlaying: false, isLoading: false }))
-          )
-        }
-
-        audioRef.current = audio
-        await audio.play()
-        toast.success(`Now playing: ${story.title}`)
-      } catch (err) {
-        toast.error(
-          err instanceof Error ? err.message : 'Failed to generate speech'
-        )
+      audio.onplay = () => {
         setLoadingId(null)
-        setStoryList((prev) =>
-          prev.map((s) => ({ ...s, isLoading: false }))
-        )
+        setPlayingId(story.id)
       }
-    },
-    [playingId]
-  )
+
+      audio.onended = () => {
+        setPlayingId(null)
+        URL.revokeObjectURL(audioUrl)
+      }
+
+      audio.onerror = () => {
+        toast.error('Playback error')
+        setPlayingId(null)
+        setLoadingId(null)
+      }
+
+      audioRef.current = audio
+      await audio.play()
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : 'Failed to generate speech')
+      setLoadingId(null)
+    }
+  }, [playingId])
 
   const stopPlayback = useCallback(() => {
     if (audioRef.current) {
@@ -259,88 +211,66 @@ export function StoryArchiveSection() {
     }
     setPlayingId(null)
     setLoadingId(null)
-    setStoryList((prev) =>
-      prev.map((s) => ({ ...s, isPlaying: false, isLoading: false }))
-    )
   }, [])
 
   const filteredStories =
     activeCategory === 'All Stories'
-      ? storyList
-      : storyList.filter((s) => s.category === activeCategory)
+      ? stories
+      : stories.filter((s) => s.category === activeCategory)
 
   return (
-    <section id="stories" className="py-24 lg:py-32 relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="stories" className="py-20 lg:py-28 relative">
+      <div className="absolute inset-0 bg-secondary/30" />
+
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-100px' }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-12"
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.5 }}
+          className="text-center mb-10"
         >
-          <Badge
-            variant="secondary"
-            className="mb-4 px-4 py-1.5 bg-amber-100 text-amber-700 border-amber-200/50 text-sm"
-          >
-            <BookOpen className="w-3.5 h-3.5 mr-1.5" />
+          <Badge variant="secondary" className="mb-3 px-3 py-1 text-xs font-medium">
+            <BookOpen className="w-3 h-3 mr-1.5" />
             Family Storytelling Archive
           </Badge>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">
             Stories That{' '}
-            <span className="bg-gradient-to-r from-amber-500 to-amber-700 bg-clip-text text-transparent">
-              Outlast Time
-            </span>
+            <span className="text-primary">Outlast Time</span>
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground max-w-2xl mx-auto">
-            Click play on any story to hear it narrated in real-time by our AI
-            voice engine. Each narrator has a unique voice that brings their
-            story to life.
+          <p className="mt-3 text-base text-muted-foreground max-w-xl mx-auto">
+            Click play on any story to hear it narrated in real-time by our AI voice engine.
           </p>
         </motion.div>
 
         {/* Now playing bar */}
         {playingId !== null && (
           <motion.div
-            initial={{ opacity: 0, y: -10 }}
+            initial={{ opacity: 0, y: -8 }}
             animate={{ opacity: 1, y: 0 }}
-            className="mb-8 bg-gradient-to-r from-amber-500 to-amber-600 rounded-2xl p-4 shadow-lg shadow-amber-500/20"
+            className="mb-8 bg-card rounded-xl p-3.5 shadow-md border border-border"
           >
             <div className="flex items-center justify-between">
-              <div className="flex items-center gap-4">
-                <div className="flex items-center gap-2">
-                  <SoundWaveMini />
-                </div>
-                <div className="text-white">
+              <div className="flex items-center gap-3">
+                <SoundWaveMini />
+                <div>
                   <p className="text-sm font-semibold">
-                    {storyList.find((s) => s.id === playingId)?.title}
+                    {stories.find((s) => s.id === playingId)?.title}
                   </p>
-                  <p className="text-xs text-amber-100">
-                    Narrated by{' '}
-                    {storyList.find((s) => s.id === playingId)?.narrator}
+                  <p className="text-xs text-muted-foreground">
+                    {stories.find((s) => s.id === playingId)?.narrator}
                   </p>
                 </div>
               </div>
-              <Button
-                onClick={stopPlayback}
-                variant="ghost"
-                size="sm"
-                className="text-white hover:bg-white/20"
-              >
-                <VolumeX className="w-5 h-5" />
+              <Button onClick={stopPlayback} variant="ghost" size="sm" className="text-muted-foreground h-8 w-8 p-0">
+                <VolumeX className="w-4 h-4" />
               </Button>
             </div>
           </motion.div>
         )}
 
         {/* Category filters */}
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.4, delay: 0.2 }}
-          className="flex flex-wrap gap-2 justify-center mb-10"
-        >
+        <div className="flex flex-wrap gap-1.5 justify-center mb-8">
           {categories.map((cat) => (
             <Button
               key={cat}
@@ -349,128 +279,104 @@ export function StoryArchiveSection() {
               onClick={() => setActiveCategory(cat)}
               className={
                 activeCategory === cat
-                  ? 'bg-gradient-to-r from-amber-500 to-amber-600 text-white shadow-md shadow-amber-500/20'
-                  : 'border-border hover:border-amber-300 hover:bg-amber-50'
+                  ? 'bg-primary text-primary-foreground shadow-sm'
+                  : 'text-xs h-8'
               }
             >
               {cat}
             </Button>
           ))}
-        </motion.div>
+        </div>
 
         {/* Story Cards */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {filteredStories.map((story, i) => (
             <motion.div
               key={story.id}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.08 }}
-              className={`group bg-card rounded-2xl border overflow-hidden transition-all duration-300 ${
-                story.isPlaying
-                  ? 'border-amber-400 shadow-lg shadow-amber-500/15'
-                  : 'border-border/50 hover:shadow-lg hover:border-amber-200/50'
+              transition={{ duration: 0.4, delay: i * 0.06 }}
+              className={`group bg-card rounded-2xl border overflow-hidden transition-all duration-200 ${
+                story.id === playingId
+                  ? 'border-primary/40 shadow-md'
+                  : 'border-border hover:shadow-md'
               }`}
             >
-              {/* Visual header */}
-              <div className="relative h-32 bg-gradient-to-br from-amber-100 via-amber-50 to-warm-100 flex items-center justify-center overflow-hidden">
-                <div className="absolute inset-0 opacity-20">
-                  <Volume2 className="w-full h-full text-amber-400" />
+              {/* Header */}
+              <div className="relative h-28 bg-secondary flex items-center justify-center overflow-hidden">
+                <div className="absolute inset-0 opacity-10">
+                  <Volume2 className="w-full h-full text-primary" />
                 </div>
-                {story.isLoading ? (
+
+                {loadingId === story.id ? (
                   <div className="relative flex flex-col items-center gap-2">
-                    <Loader2 className="w-8 h-8 text-amber-600 animate-spin" />
-                    <span className="text-xs font-medium text-amber-600 bg-white/80 backdrop-blur px-3 py-1 rounded-full">
-                      Generating voice...
+                    <Loader2 className="w-7 h-7 text-primary/70 animate-spin" />
+                    <span className="text-[10px] font-medium text-primary/70 bg-card/80 px-2.5 py-0.5 rounded-full">
+                      Generating...
                     </span>
                   </div>
-                ) : story.isPlaying ? (
-                  <div className="relative flex flex-col items-center gap-2">
+                ) : story.id === playingId ? (
+                  <div className="relative flex flex-col items-center gap-1.5">
                     <SoundWaveMini />
-                    <span className="text-xs font-medium text-amber-600 bg-white/80 backdrop-blur px-3 py-1 rounded-full">
-                      Now Playing
+                    <span className="text-[10px] font-medium text-primary bg-card/80 px-2.5 py-0.5 rounded-full">
+                      Playing
                     </span>
                   </div>
                 ) : (
                   <button
                     onClick={() => generateAndPlay(story)}
-                    className="relative w-14 h-14 rounded-full bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center shadow-lg shadow-amber-500/30 group-hover:scale-110 transition-transform duration-300"
+                    className="relative w-12 h-12 rounded-full bg-primary flex items-center justify-center shadow-md group-hover:scale-105 transition-transform"
                   >
-                    <Play className="w-6 h-6 text-white fill-white ml-0.5" />
+                    <Play className="w-5 h-5 text-primary-foreground fill-primary-foreground ml-0.5" />
                   </button>
                 )}
 
-                {/* Category badge */}
-                <Badge
-                  className="absolute top-3 right-3 bg-white/90 backdrop-blur text-amber-700 text-xs border-0"
-                  variant="secondary"
-                >
+                <Badge className="absolute top-2.5 right-2.5 bg-card/90 text-primary text-[10px] border-0" variant="secondary">
                   {story.category}
-                </Badge>
-
-                {/* AI badge */}
-                <Badge className="absolute top-3 left-3 bg-amber-500/90 backdrop-blur text-white text-xs border-0">
-                  AI Narrated
                 </Badge>
               </div>
 
               {/* Content */}
-              <div className="p-5">
+              <div className="p-4">
                 <div className="flex items-center gap-2 mb-2">
-                  <div className="w-8 h-8 rounded-full bg-gradient-to-br from-amber-200 to-amber-300 flex items-center justify-center">
-                    <span className="text-xs font-bold text-amber-700">
+                  <div className="w-7 h-7 rounded-full bg-primary/10 flex items-center justify-center">
+                    <span className="text-[10px] font-bold text-primary">
                       {story.narrator.charAt(0)}
                     </span>
                   </div>
                   <div>
-                    <p className="text-sm font-semibold text-foreground">
-                      {story.narrator}
-                    </p>
-                    <p className="text-xs text-muted-foreground">
-                      {story.relation}
-                    </p>
+                    <p className="text-xs font-semibold">{story.narrator}</p>
+                    <p className="text-[10px] text-muted-foreground">{story.relation}</p>
                   </div>
                 </div>
 
-                <h3 className="text-base font-bold text-foreground mt-3 leading-snug">
-                  {story.title}
-                </h3>
-                <p className="mt-2 text-sm text-muted-foreground line-clamp-2 leading-relaxed">
+                <h3 className="text-sm font-bold leading-snug">{story.title}</h3>
+                <p className="mt-1.5 text-xs text-muted-foreground line-clamp-2 leading-relaxed">
                   {story.description}
                 </p>
 
-                <div className="mt-4 flex items-center justify-between">
-                  <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
-                    <Clock className="w-3.5 h-3.5" />
+                <div className="mt-3 flex items-center justify-between">
+                  <span className="flex items-center gap-1 text-[10px] text-muted-foreground">
+                    <Clock className="w-3 h-3" />
                     {story.duration}
-                  </div>
+                  </span>
                   <Button
                     variant="ghost"
                     size="sm"
-                    disabled={story.isLoading}
-                    className="text-amber-600 hover:text-amber-700 hover:bg-amber-50 text-xs"
-                    onClick={() => {
-                      if (story.isPlaying) {
-                        stopPlayback()
-                      } else {
-                        generateAndPlay(story)
-                      }
-                    }}
+                    disabled={loadingId === story.id}
+                    className="text-primary hover:text-primary/80 hover:bg-primary/5 text-xs h-7 px-2"
+                    onClick={() =>
+                      story.id === playingId ? stopPlayback() : generateAndPlay(story)
+                    }
                   >
-                    {story.isLoading ? (
-                      <>
-                        <Loader2 className="w-3.5 h-3.5 mr-1 animate-spin" />
-                        Loading
-                      </>
-                    ) : story.isPlaying ? (
-                      <>
-                        <Pause className="w-3.5 h-3.5 mr-1" />
-                        Stop
-                      </>
+                    {loadingId === story.id ? (
+                      <Loader2 className="w-3 h-3 animate-spin" />
+                    ) : story.id === playingId ? (
+                      <Pause className="w-3 h-3 mr-1" /> && <span>Stop</span>
                     ) : (
                       <>
-                        <Play className="w-3.5 h-3.5 mr-1" />
+                        <Play className="w-3 h-3 mr-1" />
                         Listen
                       </>
                     )}
@@ -481,31 +387,21 @@ export function StoryArchiveSection() {
           ))}
         </div>
 
-        {/* Stats bar */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6"
-        >
+        {/* Stats */}
+        <div className="mt-14 grid grid-cols-2 md:grid-cols-4 gap-4">
           {[
             { icon: BookOpen, value: '2,847', label: 'Stories Preserved' },
             { icon: Users, value: '482', label: 'Families Served' },
             { icon: Heart, value: '15,000+', label: 'Voices Cloned' },
             { icon: Clock, value: '24/7', label: 'Always Available' },
           ].map((stat) => (
-            <div key={stat.label} className="text-center p-4">
-              <stat.icon className="w-6 h-6 text-amber-500 mx-auto mb-2" />
-              <p className="text-2xl sm:text-3xl font-bold text-foreground">
-                {stat.value}
-              </p>
-              <p className="text-sm text-muted-foreground mt-1">
-                {stat.label}
-              </p>
+            <div key={stat.label} className="text-center p-3">
+              <stat.icon className="w-5 h-5 text-primary/60 mx-auto mb-1.5" />
+              <p className="text-xl sm:text-2xl font-bold">{stat.value}</p>
+              <p className="text-xs text-muted-foreground mt-0.5">{stat.label}</p>
             </div>
           ))}
-        </motion.div>
+        </div>
       </div>
     </section>
   )

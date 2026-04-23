@@ -1,7 +1,6 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Button } from '@/components/ui/button'
 import { Star, Quote } from 'lucide-react'
 
 const testimonials = [
@@ -9,90 +8,71 @@ const testimonials = [
     name: 'Sarah Johnson',
     role: 'Daughter & Mother',
     quote:
-      'My mother passed away last year, but through Voice Vault, my children still hear her bedtime stories every night. They say goodnight to grandma in her own voice. I can\'t put a price on that.',
-    rating: 5,
+      "My mother passed away last year, but through Voice Vault, my children still hear her bedtime stories every night. They say goodnight to grandma in her own voice. I can't put a price on that.",
     initials: 'SJ',
   },
   {
     name: 'David Chen',
     role: 'Grandson',
     quote:
-      'My grandfather recorded over 40 stories about growing up in Taiwan. When the AI narrates them back in his exact voice, with the same pauses and laughs — it brings tears to my eyes every time.',
-    rating: 5,
+      "My grandfather recorded over 40 stories about growing up in Taiwan. When the AI narrates them back in his exact voice, with the same pauses and laughs — it brings tears to my eyes every time.",
     initials: 'DC',
   },
   {
     name: 'Maria Rodriguez',
     role: 'Family Archivist',
     quote:
-      'We bought the Family Heritage plan and recorded all four grandparents. Now we have an interactive family history that my kids actually want to explore. The RAG knowledge base pulls in old photos and recipes too.',
-    rating: 5,
+      "We bought the Family Heritage plan and recorded all four grandparents. Now we have an interactive family history that my kids actually want to explore. The RAG knowledge base pulls in old photos and recipes too.",
     initials: 'MR',
   },
 ]
 
 export function TestimonialsSection() {
   return (
-    <section className="py-24 lg:py-32 relative">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-amber-50/30 to-transparent" />
-
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-20 lg:py-28 relative">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-100px' }}
-          transition={{ duration: 0.6 }}
-          className="text-center mb-16"
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.5 }}
+          className="text-center mb-12"
         >
-          <p className="text-sm font-semibold text-amber-600 tracking-widest uppercase mb-3">
+          <p className="text-xs font-semibold text-primary tracking-widest uppercase mb-2">
             Family Testimonials
           </p>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight">
             Voices That{' '}
-            <span className="bg-gradient-to-r from-amber-500 to-amber-700 bg-clip-text text-transparent">
-              Move Hearts
-            </span>
+            <span className="text-primary">Move Hearts</span>
           </h2>
         </motion.div>
 
-        <div className="grid md:grid-cols-3 gap-8">
-          {testimonials.map((testimonial, i) => (
+        <div className="grid md:grid-cols-3 gap-5">
+          {testimonials.map((t, i) => (
             <motion.div
-              key={testimonial.name}
-              initial={{ opacity: 0, y: 20 }}
+              key={t.name}
+              initial={{ opacity: 0, y: 16 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="bg-card rounded-2xl p-8 border border-border/50 shadow-sm"
+              transition={{ duration: 0.4, delay: i * 0.08 }}
+              className="bg-card rounded-2xl p-6 border border-border shadow-sm"
             >
-              <Quote className="w-8 h-8 text-amber-300 mb-4" />
-
-              <p className="text-muted-foreground leading-relaxed italic">
-                &ldquo;{testimonial.quote}&rdquo;
+              <Quote className="w-6 h-6 text-primary/20 mb-3" />
+              <p className="text-sm text-muted-foreground leading-relaxed italic">
+                &ldquo;{t.quote}&rdquo;
               </p>
-
-              <div className="flex items-center gap-1 mt-4">
-                {Array.from({ length: testimonial.rating }).map((_, j) => (
-                  <Star
-                    key={j}
-                    className="w-4 h-4 text-amber-400 fill-amber-400"
-                  />
+              <div className="flex items-center gap-1 mt-3">
+                {Array.from({ length: 5 }).map((_, j) => (
+                  <Star key={j} className="w-3 h-3 text-primary/60 fill-primary/60" />
                 ))}
               </div>
-
-              <div className="mt-4 flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-amber-300 to-amber-500 flex items-center justify-center">
-                  <span className="text-sm font-bold text-white">
-                    {testimonial.initials}
-                  </span>
+              <div className="mt-3 flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center">
+                  <span className="text-[10px] font-bold text-primary">{t.initials}</span>
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-foreground">
-                    {testimonial.name}
-                  </p>
-                  <p className="text-xs text-muted-foreground">
-                    {testimonial.role}
-                  </p>
+                  <p className="text-xs font-semibold">{t.name}</p>
+                  <p className="text-[10px] text-muted-foreground">{t.role}</p>
                 </div>
               </div>
             </motion.div>

@@ -6,63 +6,55 @@ import { Mic, Sparkles, ArrowRight } from 'lucide-react'
 
 export function CTASection() {
   return (
-    <section className="py-24 lg:py-32 relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section className="py-20 lg:py-28 relative">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
-          initial={{ opacity: 0, y: 20 }}
+          initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-100px' }}
-          transition={{ duration: 0.6 }}
-          className="relative rounded-3xl overflow-hidden"
+          viewport={{ once: true, margin: '-80px' }}
+          transition={{ duration: 0.5 }}
+          className="relative rounded-2xl overflow-hidden"
         >
-          {/* Background */}
-          <div className="absolute inset-0 bg-gradient-to-br from-amber-600 via-amber-500 to-orange-500" />
-          <div className="absolute inset-0 opacity-10">
-            <div className="absolute top-0 left-0 w-72 h-72 bg-white rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
-            <div className="absolute bottom-0 right-0 w-96 h-96 bg-white rounded-full blur-3xl translate-x-1/3 translate-y-1/3" />
+          <div className="absolute inset-0 bg-primary" />
+          <div className="absolute inset-0 opacity-5">
+            <div className="absolute top-0 left-0 w-64 h-64 bg-white rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
           </div>
 
-          {/* Content */}
-          <div className="relative px-8 py-16 sm:px-16 sm:py-20 text-center">
+          <div className="relative px-6 py-14 sm:px-12 sm:py-16 text-center">
             <motion.div
               initial={{ scale: 0 }}
               whileInView={{ scale: 1 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: 0.2 }}
-              className="w-16 h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center mx-auto mb-8"
+              transition={{ duration: 0.4, delay: 0.15 }}
+              className="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center mx-auto mb-6"
             >
-              <Mic className="w-8 h-8 text-white" />
+              <Mic className="w-6 h-6 text-primary-foreground" />
             </motion.div>
 
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white tracking-tight max-w-3xl mx-auto">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-primary-foreground tracking-tight max-w-2xl mx-auto">
               Don&apos;t Wait Until Their Voice Is Gone
             </h2>
 
-            <p className="mt-6 text-lg text-amber-100 max-w-2xl mx-auto leading-relaxed">
-              Every day, priceless family stories and voices are lost forever.
-              Start preserving them today. In just 15 minutes, you can create a
-              voice time capsule that will be cherished for generations.
+            <p className="mt-4 text-sm sm:text-base text-primary-foreground/70 max-w-lg mx-auto leading-relaxed">
+              Every day, priceless family stories and voices are lost forever. Start preserving them today. In just 15 minutes, you can create a voice time capsule that will be cherished for generations.
             </p>
 
-            <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-              <Button
-                size="lg"
-                className="bg-white text-amber-700 hover:bg-amber-50 shadow-xl text-base px-8 h-13 font-semibold"
-              >
-                <Sparkles className="w-5 h-5 mr-2" />
+            <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
+              <Button size="lg" className="bg-card text-foreground hover:bg-card/90 shadow-lg text-sm px-6 h-11">
+                <Sparkles className="w-4 h-4 mr-2" />
                 Start Your Voice Vault
-                <ArrowRight className="w-5 h-5 ml-2" />
+                <ArrowRight className="w-4 h-4 ml-2" />
               </Button>
               <Button
                 variant="outline"
                 size="lg"
-                className="border-white/30 text-white hover:bg-white/10 text-base px-8 h-13"
+                className="border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10 text-sm px-6 h-11"
               >
                 Gift to a Loved One
               </Button>
             </div>
 
-            <p className="mt-6 text-sm text-amber-200/80">
+            <p className="mt-4 text-[10px] text-primary-foreground/50">
               One-time payment. Permanent storage. No subscription required.
             </p>
           </div>

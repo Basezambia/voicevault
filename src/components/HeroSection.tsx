@@ -3,27 +3,22 @@
 import { motion } from 'framer-motion'
 import { Button } from '@/components/ui/button'
 import { Badge } from '@/components/ui/badge'
-import {
-  Play,
-  ArrowRight,
-  Sparkles,
-  Lock,
-} from 'lucide-react'
+import { Play, Sparkles } from 'lucide-react'
 
 function SoundWaveVisualizer() {
-  const bars = [12, 24, 18, 32, 20, 28, 14, 26, 22, 16, 30, 10, 20, 28, 14]
+  const bars = [12, 22, 16, 28, 18, 24, 10, 20, 26, 14, 22, 8, 18, 24, 12]
 
   return (
-    <div className="flex items-center justify-center gap-[3px] h-12">
+    <div className="flex items-center justify-center gap-[2px] h-10">
       {bars.map((height, i) => (
         <motion.div
           key={i}
-          className="w-[3px] rounded-full bg-gradient-to-t from-amber-500 to-amber-300"
-          initial={{ height: 4 }}
+          className="w-[2px] rounded-full bg-primary/60"
+          initial={{ height: 3 }}
           animate={{ height: `${height}px` }}
           transition={{
-            duration: 0.8,
-            delay: i * 0.05,
+            duration: 0.9,
+            delay: i * 0.04,
             repeat: Infinity,
             repeatType: 'reverse',
             ease: 'easeInOut',
@@ -36,48 +31,44 @@ function SoundWaveVisualizer() {
 
 export function HeroSection() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
-      {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-warm-50 via-background to-amber-50/30" />
-      <div className="absolute top-20 right-10 w-72 h-72 bg-amber-200/20 rounded-full blur-3xl" />
-      <div className="absolute bottom-20 left-10 w-96 h-96 bg-amber-100/30 rounded-full blur-3xl" />
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-14">
+      {/* Subtle background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-warm-50 via-background to-background" />
+      <div className="absolute top-32 right-20 w-80 h-80 bg-primary/[0.04] rounded-full blur-3xl" />
+      <div className="absolute bottom-20 left-10 w-96 h-96 bg-warm-200/20 rounded-full blur-3xl" />
 
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Left Content */}
+          {/* Left */}
           <div className="text-center lg:text-left">
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5 }}
             >
-              <Badge
-                variant="secondary"
-                className="mb-6 px-4 py-1.5 bg-amber-100 text-amber-700 border-amber-200/50 text-sm font-medium"
-              >
-                <Lock className="w-3.5 h-3.5 mr-1.5" />
+              <Badge variant="secondary" className="mb-5 px-3 py-1 text-xs font-medium">
                 One-Time Premium Fee — Yours Forever
               </Badge>
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.1]"
+              transition={{ duration: 0.5, delay: 0.1 }}
+              className="text-4xl sm:text-5xl lg:text-[3.25rem] font-bold tracking-tight leading-[1.1]"
             >
               Preserve Their Voice.{' '}
-              <span className="bg-gradient-to-r from-amber-500 to-amber-700 bg-clip-text text-transparent">
+              <span className="text-primary">
                 Keep Their Stories
               </span>{' '}
               Alive.
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-xl mx-auto lg:mx-0 leading-relaxed"
+              transition={{ duration: 0.5, delay: 0.2 }}
+              className="mt-5 text-base sm:text-lg text-muted-foreground max-w-lg mx-auto lg:mx-0 leading-relaxed"
             >
               Clone your family&apos;s voices and create a timeless archive of stories,
               memories, and wisdom. Grandchildren will hear their grandparents&apos;
@@ -85,96 +76,87 @@ export function HeroSection() {
             </motion.p>
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              className="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start"
+              transition={{ duration: 0.5, delay: 0.3 }}
+              className="mt-7 flex flex-col sm:flex-row gap-3 justify-center lg:justify-start"
             >
-              <Button
-                size="lg"
-                className="bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white shadow-lg shadow-amber-500/25 text-base px-8 h-12"
-              >
-                <Sparkles className="w-5 h-5 mr-2" />
+              <Button size="lg" className="bg-primary text-primary-foreground text-sm px-6 h-11 shadow-sm">
+                <Sparkles className="w-4 h-4 mr-2" />
                 Start Preserving Voices
               </Button>
-              <Button
-                variant="outline"
-                size="lg"
-                className="text-base px-8 h-12 border-amber-200 hover:bg-amber-50"
-              >
-                <Play className="w-5 h-5 mr-2" />
+              <Button variant="outline" size="lg" className="text-sm px-6 h-11">
+                <Play className="w-4 h-4 mr-2" />
                 Watch Demo
               </Button>
             </motion.div>
 
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              className="mt-8 flex items-center gap-6 justify-center lg:justify-start text-sm text-muted-foreground"
+              transition={{ duration: 0.5, delay: 0.4 }}
+              className="mt-6 flex items-center gap-5 justify-center lg:justify-start text-xs text-muted-foreground"
             >
-              <div className="flex items-center gap-1.5">
-                <div className="w-2 h-2 rounded-full bg-green-500" />
+              <span className="flex items-center gap-1.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                 No subscription
-              </div>
-              <div className="flex items-center gap-1.5">
-                <div className="w-2 h-2 rounded-full bg-green-500" />
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                 5,000+ voices
-              </div>
-              <div className="flex items-center gap-1.5">
-                <div className="w-2 h-2 rounded-full bg-green-500" />
+              </span>
+              <span className="flex items-center gap-1.5">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
                 31 languages
-              </div>
+              </span>
             </motion.div>
           </div>
 
-          {/* Right Visual */}
+          {/* Right */}
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
+            initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
+            transition={{ duration: 0.7, delay: 0.2 }}
             className="relative"
           >
-            <div className="relative rounded-2xl overflow-hidden shadow-2xl shadow-amber-900/10">
+            <div className="relative rounded-2xl overflow-hidden shadow-lg shadow-black/5">
               <img
                 src="/hero-family.png"
                 alt="Grandparent telling stories to grandchild"
                 className="w-full aspect-[16/10] object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
             </div>
 
-            {/* Floating sound wave card */}
+            {/* Floating card */}
             <motion.div
-              initial={{ opacity: 0, x: 30 }}
+              initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 0.8 }}
-              className="absolute -bottom-4 -left-4 sm:-bottom-6 sm:-left-6 bg-card/95 backdrop-blur-xl rounded-2xl p-4 shadow-xl border border-border/50 float-animation"
+              transition={{ duration: 0.5, delay: 0.7 }}
+              className="absolute -bottom-3 -left-3 sm:-bottom-4 sm:-left-4 bg-card/95 backdrop-blur-xl rounded-xl p-3.5 shadow-lg border border-border float-animation"
             >
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center">
-                  <Play className="w-5 h-5 text-white fill-white ml-0.5" />
+              <div className="flex items-center gap-2.5">
+                <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center">
+                  <Play className="w-3.5 h-3.5 text-primary-foreground fill-primary-foreground ml-0.5" />
                 </div>
                 <div>
-                  <p className="text-sm font-semibold text-foreground">
-                    Grandma&apos;s Lullaby
-                  </p>
-                  <p className="text-xs text-muted-foreground">Playing now...</p>
+                  <p className="text-xs font-semibold">Grandma&apos;s Lullaby</p>
+                  <p className="text-[10px] text-muted-foreground">Playing now...</p>
                 </div>
               </div>
               <SoundWaveVisualizer />
             </motion.div>
 
-            {/* Floating stat card */}
+            {/* Stat card */}
             <motion.div
-              initial={{ opacity: 0, x: -30 }}
+              initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
-              transition={{ duration: 0.6, delay: 1 }}
-              className="absolute -top-4 -right-4 sm:-top-6 sm:-right-6 bg-card/95 backdrop-blur-xl rounded-2xl p-4 shadow-xl border border-border/50 float-animation"
-              style={{ animationDelay: '1s' }}
+              transition={{ duration: 0.5, delay: 0.9 }}
+              className="absolute -top-3 -right-3 sm:-top-4 sm:-right-4 bg-card/95 backdrop-blur-xl rounded-xl p-3.5 shadow-lg border border-border float-animation"
+              style={{ animationDelay: '1.2s' }}
             >
-              <p className="text-2xl font-bold text-amber-600">2,847</p>
-              <p className="text-xs text-muted-foreground">Stories preserved</p>
+              <p className="text-xl font-bold text-primary">2,847</p>
+              <p className="text-[10px] text-muted-foreground">Stories preserved</p>
             </motion.div>
           </motion.div>
         </div>

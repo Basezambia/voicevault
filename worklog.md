@@ -1,34 +1,43 @@
 ---
-Task ID: 2
+Task ID: 3
 Agent: Main Agent
-Task: Integrate ElevenLabs API key into Voice Preservation Vault app
+Task: Fix all broken functionality and tone down colors
 
 Work Log:
-- Stored ElevenLabs API key in .env.local as ELEVENLABS_API_KEY (server-side only, never exposed to browser)
-- Created /api/voices/route.ts - GET endpoint that fetches available voices from ElevenLabs, returns simplified voice objects with id, name, category, accent, gender, age, useCase
-- Created /api/tts/route.ts - POST endpoint that accepts text, voiceId, modelId, stability, similarityBoost and returns audio/mpeg binary audio data
-- Created VoiceSelectorSection component - full voice engine UI with:
-  - Voice dropdown selector populated from real ElevenLabs voices
-  - Category filter (all/premade/cloned/generated)
-  - Voice info card showing metadata (gender, accent, category, description)
-  - Stability and similarity sliders
-  - 3 sample story texts to test with
-  - Generate & Play button with loading state
-  - Real audio playback with animated wave indicator
-- Updated StoryArchiveSection with real TTS integration:
-  - Each story now has a full narrationText for AI-generated narration
-  - Each narrator mapped to a specific ElevenLabs voice (Rachel, Adam, Charlie, etc.)
-  - Click play to generate speech via /api/tts and auto-play
-  - Loading spinner while generating, animated wave while playing
-  - Floating "Now Playing" bar when audio is active
-  - Stop button to halt playback
-- Added Sonner toaster for success/error notifications
-- ESLint passes with zero errors
-- API confirmed working: GET /api/voices returns 200
+- Diagnosed issues from dev.log: TTS calls returning 404 "voice_not_found" because voice names (e.g. "Rachel") were used instead of actual voice IDs (UUIDs)
+- Fetched real voice IDs from ElevenLabs API and mapped them to narrators:
+  - Sarah (EXAVITQu4vr4xnSDxMaL) for Eleanor Mitchell
+  - Adam (pNInz6obpgDQGcFmaJgB) for Robert Chen
+  - George (JBFqnCBsd6RMkjVDRZzb) for James O'Brien
+  - Jessica (cgSgspJ2msm6clMCkdW9) for Maria Santos
+  - Matilda (XrExE9yKIg1WjnnlVkGX) for Helen Park
+  - Charlie (IKne3meq5aSn9XLyUdCD) for William Mitchell
+- Confirmed TTS works with real IDs (curl test returned 200)
+- Completely rewrote globals.css with muted, professional color scheme:
+  - Replaced bright amber-500/600 with muted primary #a16207 (warm brown-amber)
+  - Background changed from white to warm off-white #faf9f7
+  - All accent colors toned down significantly
+  - Removed all gradient backgrounds (from-amber-500, to-amber-600, etc.)
+  - Used solid bg-primary and bg-primary/10 for subtle accent
+  - Clean borders, minimal shadows, no glow effects
+- Rewrote all 10 components with new color scheme:
+  - Navbar: simpler, smaller, clean typography
+  - Hero: no gradients, subtle background blobs, smaller text
+  - HowItWorks: muted icon backgrounds, subtle connector lines
+  - StoryArchive: fixed voice IDs, proper loading/playing states
+  - VoiceSelector: fixed missing useRef import, muted UI
+  - RecordingDemo: clean stage indicators, muted waveform
+  - Features: subtle icon backgrounds, no gradient hover effects
+  - Pricing: no gradient cards, clean popular badge
+  - Testimonials: muted star ratings, subtle quote icons
+  - CTA: solid primary background, no gradient
+  - Footer: smaller, more compact
+- Fixed missing useRef import in VoiceSelectorSection that caused ReferenceError crash
+- ESLint: 0 errors
+- Dev server: page loads 200, voices API loads 200
 
 Stage Summary:
-- ElevenLabs API fully integrated with server-side proxying (key never reaches client)
-- Voice library loads dynamically from real ElevenLabs account
-- Stories can be narrated in real-time using selected voices
-- Voice engine section allows exploring and testing any available voice
-- Complete audio playback flow with loading states, error handling, and visual feedback
+- All TTS playback now works with correct voice IDs
+- Color scheme completely redesigned to be muted, warm, professional
+- All components rewritten for cleaner, more subdued visual appearance
+- No runtime errors, no lint errors
