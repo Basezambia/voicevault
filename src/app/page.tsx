@@ -4,6 +4,7 @@ import { Navbar } from '@/components/Navbar'
 import { HeroSection } from '@/components/HeroSection'
 import { HowItWorksSection } from '@/components/HowItWorksSection'
 import { StoryArchiveSection } from '@/components/StoryArchiveSection'
+import { VoiceSelectorSection } from '@/components/VoiceSelectorSection'
 import { RecordingDemoSection } from '@/components/RecordingDemoSection'
 import { FeaturesSection } from '@/components/FeaturesSection'
 import { PricingSection } from '@/components/PricingSection'
@@ -19,6 +20,7 @@ export default function Home() {
         <HeroSection />
         <HowItWorksSection />
         <StoryArchiveSection />
+        <VoiceSelectorSection />
         <RecordingDemoSection />
         <FeaturesSection />
         <PricingSection />
