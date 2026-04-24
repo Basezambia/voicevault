@@ -75,10 +75,19 @@ export function Navbar() {
         </div>
 
         <div className="hidden md:flex items-center gap-2">
-          <Button variant="ghost" size="sm" className="text-muted-foreground text-sm">
-            Sign In
+          <Button 
+            variant="ghost" 
+            size="sm" 
+            className="text-muted-foreground text-sm"
+            onClick={() => window.location.href = '/profile'}
+          >
+            My Profile
           </Button>
-          <Button size="sm" className="bg-primary text-primary-foreground text-sm">
+          <Button 
+            size="sm" 
+            className="bg-primary text-primary-foreground text-sm"
+            onClick={() => window.location.href = '/profile'}
+          >
             Get Started
           </Button>
         </div>
@@ -111,8 +120,19 @@ export function Navbar() {
                   ))}
                 </div>
                 <div className="mt-auto p-3 border-t border-border flex flex-col gap-2">
-                  <Button variant="outline" className="w-full text-sm">Sign In</Button>
-                  <Button className="w-full bg-primary text-primary-foreground text-sm">Get Started</Button>
+                  <Button 
+                    variant="outline" 
+                    className="w-full text-sm"
+                    onClick={() => window.location.href = '/profile'}
+                  >
+                    My Profile
+                  </Button>
+                  <Button 
+                    className="w-full bg-primary text-primary-foreground text-sm"
+                    onClick={() => window.location.href = '/profile'}
+                  >
+                    Get Started
+                  </Button>
                 </div>
               </div>
             </SheetContent>
